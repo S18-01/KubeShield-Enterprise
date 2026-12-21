@@ -11,9 +11,7 @@
 
 ### ▶ [Live dashboard and scanner demo](https://kube-shield-enterprise.vercel.app)
 
-<!-- Add a dashboard screenshot here once captured:
-![KubeShield dashboard](docs/dashboard.png)
--->
+[![KubeShield Enterprise live demo](docs/screenshot.jpg)](https://kube-shield-enterprise.vercel.app)
 
 ---
 
