@@ -7,7 +7,6 @@
 ![Terraform](https://img.shields.io/badge/Terraform-AWS%20EKS-7B42BC?logo=terraform&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-0%20HIGH%2FCRITICAL-1904DA)
 ![Checkov](https://img.shields.io/badge/Checkov-125%20passed-4CAF50)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ### ▶ [Live dashboard and scanner demo](https://kube-shield-enterprise.vercel.app)
 
@@ -110,7 +109,3 @@ See the [operations guide](docs/operations.md) for monitoring setup, Prometheus 
 
 **Siddharth Muragundla**, M.Eng. Cybersecurity, University of Maryland, College Park
 [Portfolio](https://siddharth-muragundla.vercel.app) · [LinkedIn](https://www.linkedin.com/in/siddhum) · [GitHub](https://github.com/S18-01)
-
-## License
-
-[MIT](LICENSE)
